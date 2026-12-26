@@ -1,0 +1,117 @@
+name: Update README
+
+# Har roz chalta hai aur README ki "Latest Repositories" table
+# khud GitHub se dobara bana deta hai. Manual edit ki zarurat nahi.
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rebuild latest repositories table
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess
+          from datetime import datetime, timezone
+
+          owner = os.environ["OWNER"]
+
+          raw = subprocess.check_output(
+              ["gh", "api", "--paginate",
+               f"/users/{owner}/repos?sort=pushed&per_page=100"],
+              text=True,
+          )
+          # --paginate can concatenate several JSON arrays
+          repos = []
+          decoder = json.JSONDecoder()
+          idx = 0
+          while idx < len(raw):
+              while idx < len(raw) and raw[idx].isspace():
+                  idx += 1
+              if idx >= len(raw):
+                  break
+              chunk, idx = decoder.raw_decode(raw, idx)
+              repos.extend(chunk)
+
+          SKIP = {owner.lower()}  # the profile repo itself
+          picked = [
+              r for r in repos
+              if not r.get("fork")
+              and not r.get("archived")
+              and not r.get("private")
+              and r["name"].lower() not in SKIP
+          ][:6]
+
+          def ago(ts):
+              then = datetime.fromisoformat(ts.replace("Z", "+00:00"))
+              days = (datetime.now(timezone.utc) - then).days
+              if days <= 0:
+                  return "today"
+              if days == 1:
+                  return "yesterday"
+              if days < 30:
+                  return f"{days} days ago"
+              if days < 365:
+                  return f"{days // 30} mo ago"
+              return f"{days // 365} yr ago"
+
+          lines = [
+              "| Repository | About | Language | Last push |",
+              "| :--- | :--- | :--- | :--- |",
+          ]
+          for r in picked:
+              desc = (r.get("description") or "—").replace("|", "\\|").strip()
+              if len(desc) > 90:
+                  desc = desc[:87].rstrip() + "…"
+              lang = r.get("language") or "—"
+              lines.append(
+                  f"| **[{r['name']}]({r['html_url']})** | {desc} | `{lang}` | {ago(r['pushed_at'])} |"
+              )
+
+          stamp = datetime.now(timezone.utc).strftime("%d %b %Y")
+          table = "\n".join(lines) + f"\n\n<sub>Auto-updated on {stamp} UTC.</sub>"
+
+          path = "README.md"
+          with open(path, encoding="utf-8") as fh:
+              readme = fh.read()
+
+          new = re.sub(
+              r"(<!--START:projects-->).*?(<!--END:projects-->)",
+              lambda m: f"{m.group(1)}\n{table}\n{m.group(2)}",
+              readme,
+              flags=re.S,
+          )
+
+          if new != readme:
+              with open(path, "w", encoding="utf-8") as fh:
+                  fh.write(new)
+              print("README updated")
+          else:
+              print("No change")
+          PY
+
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md)" ]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore: refresh latest repositories table"
+            git push
+          else
+            echo "Nothing to commit"
+          fi

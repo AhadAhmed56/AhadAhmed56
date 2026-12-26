@@ -33,7 +33,7 @@ Most of my day goes into a **multi-tenant ERP platform** at Alkhair Innovative T
 
 - 🏢 Full-Stack Developer at **KhairFlow / Alkhair Innovative Tech Solutions**
 - 🧩 Strongest in **Next.js + TypeScript** on the frontend, **Django / DRF** on the backend
-- 🚀 Shipped **87+ merged pull requests** in a single production repo this quarter
+- 🚀 Ship features through **pull request + peer review** on a live production codebase
 - 🔍 Active **code reviewer** — I care about error contracts, auth hardening & DX
 - 💬 Ask me about **Next.js App Router, Django REST, multi-tenancy, auth**
 - 📬 Open to **freelance projects** and **remote collaboration**
@@ -45,11 +45,9 @@ Most of my day goes into a **multi-tenant ERP platform** at Alkhair Innovative T
 
 <img src="https://streak-stats.demolab.com?user=AhadAhmed56&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117" alt="GitHub streak" width="100%" />
 
-<br/><br/>
-
-**`1,600+`** contributions in the last year
 <br/>
-**`27`** repositories · **`84%`** commits · **`16%`** PRs
+
+<sub>↑ live — updates itself on every visit</sub>
 
 </div>
 
@@ -145,6 +143,14 @@ Small, focused apps where I drilled DOM, state and API handling — [Weather App
 </table>
 
 > 📌 More public work: **[explore all repositories »](https://github.com/AhadAhmed56?tab=repositories)**
+
+---
+
+## 🔄 Latest Repositories
+
+<!-- This table rebuilds itself daily from GitHub — do not edit by hand. -->
+<!--START:projects-->
+<!--END:projects-->
 
 ---
 
