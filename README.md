@@ -1,16 +1,194 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**AhadAhmed56/AhadAhmed56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=210&section=header&text=Ahad%20Ahmed&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Next.js%20%2B%20Django%20%E2%80%A2%20Karachi,%20PK&descAlignY=56&descSize=16" alt="Ahad Ahmed" />
 
-Here are some ideas to get you started:
+<p>
+  <a href="https://nexalab.ahadahmed56.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/ahad-ahmed-843124268"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ahadahmed453266@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Karachi-Pakistan-16a34a?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Remote-8b5cf6?style=flat-square" alt="Open to work" />
+  <img src="https://komarev.com/ghpvc/?username=AhadAhmed56&style=flat-square&color=0ea5e9" alt="Profile views" />
+  <a href="https://github.com/AhadAhmed56?tab=followers"><img src="https://img.shields.io/github/followers/AhadAhmed56?style=flat-square&color=0ea5e9&label=Followers" alt="Followers" /></a>
+</p>
+
+### Building production web apps — not tutorials.
+
+</div>
+
+---
+
+<table>
+<tr>
+<td width="58%" valign="top">
+
+### Hi, I'm Ahad 👋
+
+I'm a full-stack developer from Karachi who builds **fast, polished, production-grade web applications** — the kind that real teams use every day, not demos.
+
+Most of my day goes into a **multi-tenant ERP platform** at Alkhair Innovative Tech Solutions: shipping features end-to-end across **9 product frontends**, reviewing teammates' pull requests, and keeping the codebase clean as it scales.
+
+- 🏢 Full-Stack Developer at **KhairFlow / Alkhair Innovative Tech Solutions**
+- 🧩 Strongest in **Next.js + TypeScript** on the frontend, **Django / DRF** on the backend
+- 🚀 Shipped **87+ merged pull requests** in a single production repo this quarter
+- 🔍 Active **code reviewer** — I care about error contracts, auth hardening & DX
+- 💬 Ask me about **Next.js App Router, Django REST, multi-tenancy, auth**
+- 📬 Open to **freelance projects** and **remote collaboration**
+
+</td>
+<td width="42%" valign="top">
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=AhadAhmed56&theme=tokyonight&hide_border=true&border_radius=10&background=0D1117" alt="GitHub streak" width="100%" />
+
+<br/><br/>
+
+**`1,600+`** contributions in the last year
+<br/>
+**`27`** repositories · **`84%`** commits · **`16%`** PRs
+
+</div>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠 Tech Stack
+
+<div align="center">
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,javascript,tailwind,redux,html,css&theme=dark" alt="Frontend stack" />
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=django,python,fastapi,nodejs,postgres,mysql,sqlite,redis&theme=dark" alt="Backend stack" />
+
+**Tools & Deployment**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vercel,cloudflare,postman,vscode&theme=dark" alt="Tools" />
+
+</div>
+
+<div align="center">
+
+| Area | What I use |
+| :--- | :--- |
+| **Frontend** | Next.js (App Router), React, TypeScript, Tailwind CSS |
+| **Backend** | Django, Django REST Framework, Python, REST APIs |
+| **Database** | PostgreSQL, MySQL, SQLite |
+| **Auth & Security** | JWT / session auth, role-based access, multi-tenant isolation |
+| **DevOps** | Git, GitHub Actions, Docker, Vercel, Cloudflare Workers |
+
+</div>
+
+---
+
+## 🚀 Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏢 ERP 2.0 — Multi-Tenant Platform
+`Private · Alkhair Innovative Tech Solutions`
+
+A large multi-product ERP covering **HRMS, AMS/LMS and HMS** modules with strict tenant isolation, invite-based onboarding and shared clinical catalogs.
+
+**My role:** feature delivery across 9 frontends, auth & console hardening, error-code contracts, and peer code review.
+
+`Next.js` `TypeScript` `Django` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+### 🌐 NexaLab — Portfolio Platform
+[`Live`](https://nexalab.ahadahmed56.workers.dev/) · `Public`
+
+My personal developer platform, deployed on **Cloudflare Workers** for edge-fast loads — showcasing projects, services and contact flow.
+
+**Focus:** performance, clean UI, responsive layout and zero-cost edge hosting.
+
+`Next.js` `TypeScript` `Tailwind` `Cloudflare`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🍯 HoneyPot
+[`Repo`](https://github.com/AhadAhmed56/HoneyPot) · `Public`
+
+A front-end build exploring layout, interaction and responsive design patterns from scratch.
+
+`HTML` `CSS` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
+
+### 🧪 JavaScript Mini-Builds
+`Public`
+
+Small, focused apps where I drilled DOM, state and API handling — [Weather App](https://github.com/AhadAhmed56/Weather-App), [Resto](https://github.com/AhadAhmed56/Resto.project), [Clock](https://github.com/AhadAhmed56/clock), [Number Guess](https://github.com/AhadAhmed56/number-Guess).
+
+`JavaScript` `HTML` `CSS`
+
+</td>
+</tr>
+</table>
+
+> 📌 More public work: **[explore all repositories »](https://github.com/AhadAhmed56?tab=repositories)**
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AhadAhmed56&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&border_radius=10&bg_color=0D1117&title_color=0ea5e9&icon_color=0ea5e9" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhadAhmed56&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=10&bg_color=0D1117&title_color=0ea5e9" alt="Top languages" />
+
+<br/><br/>
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=AhadAhmed56&theme=tokyo-night&hide_border=true&radius=10&bg_color=0D1117&color=0ea5e9&line=0ea5e9&point=ffffff&area=true" alt="Contribution graph" />
+
+<br/>
+
+<!-- Snake animation — needs the workflow in .github/workflows/snake.yml (see setup notes) -->
+<img width="98%" src="https://raw.githubusercontent.com/AhadAhmed56/AhadAhmed56/output/snake.svg" alt="Contribution snake" />
+
+</div>
+
+---
+
+## 🎯 Currently
+
+- Going deeper into **Next.js App Router patterns** — server actions, caching, streaming
+- Strengthening **Django architecture**: clean service layers, testing, query performance
+- Learning **Docker & CI/CD** workflows for smoother production deploys
+- Open to **freelance work** — Next.js + Django builds, dashboards and internal tools
+
+---
+
+<div align="center">
+
+## 🤝 Let's Build Something
+
+<a href="mailto:ahadahmed453266@gmail.com"><img src="https://img.shields.io/badge/ahadahmed453266@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/ahad-ahmed-843124268"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://nexalab.ahadahmed56.workers.dev/"><img src="https://img.shields.io/badge/View%20Portfolio-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+
+<br/><br/>
+
+***"Ship it, review it, improve it — every single day."***
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=120&section=footer" alt="footer" />
+
+</div>
