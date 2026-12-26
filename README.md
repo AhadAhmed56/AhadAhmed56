@@ -150,6 +150,16 @@ Small, focused apps where I drilled DOM, state and API handling — [Weather App
 
 <!-- This table rebuilds itself daily from GitHub — do not edit by hand. -->
 <!--START:projects-->
+| Repository | About | Language | Last push |
+| :--- | :--- | :--- | :--- |
+| **[website-1-to-3](https://github.com/AhadAhmed56/website-1-to-3)** | — | `—` | 3 mo ago |
+| **[Class-1-to-3](https://github.com/AhadAhmed56/Class-1-to-3)** | — | `HTML` | 3 mo ago |
+| **[HoneyPot](https://github.com/AhadAhmed56/HoneyPot)** | — | `HTML` | 7 mo ago |
+| **[Ahad-6-t](https://github.com/AhadAhmed56/Ahad-6-t)** | — | `HTML` | 9 mo ago |
+| **[Bano-qabil](https://github.com/AhadAhmed56/Bano-qabil)** | bano-qabil | `HTML` | 1 yr ago |
+| **[app-Weather](https://github.com/AhadAhmed56/app-Weather)** | — | `JavaScript` | 1 yr ago |
+
+<sub>Auto-updated on 26 Dec 2026 UTC.</sub>
 <!--END:projects-->
 
 ---
