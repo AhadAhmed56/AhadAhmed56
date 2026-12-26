@@ -29,7 +29,7 @@
 
 I'm a full-stack developer from Karachi who builds **fast, polished, production-grade web applications** — the kind that real teams use every day, not demos.
 
-Most of my day goes into a **multi-tenant ERP platform** at Alkhair Innovative Tech Solutions: shipping features end-to-end across **9 product frontends**, reviewing teammates' pull requests, and keeping the codebase clean as it scales.
+Most of my day goes into a **multi-tenant ERP platform**: shipping features end-to-end across several product frontends, reviewing teammates' pull requests, and keeping the codebase clean as it scales.
 
 - 🏢 Full-Stack Developer at **KhairFlow / Alkhair Innovative Tech Solutions**
 - 🧩 Strongest in **Next.js + TypeScript** on the frontend, **Django / DRF** on the backend
@@ -95,12 +95,12 @@ Most of my day goes into a **multi-tenant ERP platform** at Alkhair Innovative T
 <tr>
 <td width="50%" valign="top">
 
-### 🏢 ERP 2.0 — Multi-Tenant Platform
-`Private · Alkhair Innovative Tech Solutions`
+### 🏢 Enterprise ERP Platform
+`Private · professional work`
 
-A large multi-product ERP covering **HRMS, AMS/LMS and HMS** modules with strict tenant isolation, invite-based onboarding and shared clinical catalogs.
+A multi-tenant business platform running several products from one codebase, with strict data isolation per organization and invite-based onboarding.
 
-**My role:** feature delivery across 9 frontends, auth & console hardening, error-code contracts, and peer code review.
+**My role:** end-to-end feature delivery across multiple frontends, auth & console hardening, standardized error contracts, and peer code review.
 
 `Next.js` `TypeScript` `Django` `PostgreSQL`
 
@@ -108,7 +108,7 @@ A large multi-product ERP covering **HRMS, AMS/LMS and HMS** modules with strict
 <td width="50%" valign="top">
 
 ### 🌐 NexaLab — Portfolio Platform
-[`Live`](https://nexalab.ahadahmed56.workers.dev/) · `Public`
+[`Live`](https://nexalab.ahadahmed56.workers.dev/) · `Source private`
 
 My personal developer platform, deployed on **Cloudflare Workers** for edge-fast loads — showcasing projects, services and contact flow.
 
@@ -143,6 +143,27 @@ Small, focused apps where I drilled DOM, state and API handling — [Weather App
 </table>
 
 > 📌 More public work: **[explore all repositories »](https://github.com/AhadAhmed56?tab=repositories)**
+
+---
+
+## 🔒 Behind the Private Repos
+
+Most of what I build ships to real users, which means the source lives in private repositories. Here is what that work actually involves:
+
+| Area | What I build |
+| :--- | :--- |
+| **Multi-tenant SaaS** | One codebase serving many organizations — strict data isolation, per-tenant roles, invite-based onboarding |
+| **Learning platforms** | Course delivery, enrolment, progress tracking and assessment flows |
+| **Operations consoles** | Admin dashboards, record management, reporting and role-gated internal tools |
+| **Business websites & CMS** | Marketing sites and content-managed pages, built for speed and easy editing |
+| **Auth & security** | Session/JWT handling, role-based access control, console hardening, error-code contracts |
+| **Code review** | Reviewing teammates' pull requests — scope, security and consistency across products |
+
+<div align="center">
+
+<sub>The contribution graph above counts this work. The code stays private, but I'm always happy to walk through the architecture and trade-offs in a conversation.</sub>
+
+</div>
 
 ---
 
