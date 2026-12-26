@@ -161,7 +161,6 @@ Small, focused apps where I drilled DOM, state and API handling — [Weather App
 
 <br/>
 
-<img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AhadAhmed56&theme=tokyonight" alt="Commit stats" />
 <img height="190" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AhadAhmed56&theme=tokyonight&utcOffset=5" alt="Productive time" />
 
 <br/><br/>
