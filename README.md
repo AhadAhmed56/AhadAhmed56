@@ -176,11 +176,11 @@ Most of what I build ships to real users, which means the source lives in privat
 | **[website-1-to-3](https://github.com/AhadAhmed56/website-1-to-3)** | — | `—` | 4 mo ago |
 | **[Class-1-to-3](https://github.com/AhadAhmed56/Class-1-to-3)** | — | `HTML` | 4 mo ago |
 | **[HoneyPot](https://github.com/AhadAhmed56/HoneyPot)** | — | `HTML` | 7 mo ago |
-| **[Ahad-6-t](https://github.com/AhadAhmed56/Ahad-6-t)** | — | `HTML` | 9 mo ago |
+| **[Ahad-6-t](https://github.com/AhadAhmed56/Ahad-6-t)** | — | `HTML` | 10 mo ago |
 | **[Bano-qabil](https://github.com/AhadAhmed56/Bano-qabil)** | bano-qabil | `HTML` | 1 yr ago |
 | **[app-Weather](https://github.com/AhadAhmed56/app-Weather)** | — | `JavaScript` | 1 yr ago |
 
-<sub>Auto-updated on 30 Dec 2026 UTC.</sub>
+<sub>Auto-updated on 31 Dec 2026 UTC.</sub>
 <!--END:projects-->
 
 ---
